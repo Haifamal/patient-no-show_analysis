@@ -2,14 +2,14 @@
 
 
 
-Business Problem
+Business Problem:
 
 Missed medical appointments waste healthcare resources and disrupt patient care. This project analyzes appointment data to identify factors associated with no-shows and help healthcare providers develop strategies to improve attendance and reduce missed appointments.
 
 Dataset: Medical Appointment No Shows — Kaggle (CC BY-NC-SA 4.0)
 https://www.kaggle.com/datasets/joniarroba/noshowappointments
 
-Tools: MySQL
+Tools: Microsoft Excel, MySQL Workbench
 
 Techniques Used:
 
